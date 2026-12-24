@@ -23,3 +23,5 @@ The browser test runs a login flow, checks 6 inventory items, saves `reports/inv
 Pure functions first, browser last. The logic tests run in milliseconds with no network. The one browser test proves the harness drives a real site.
 
 Proof base: 100 clinic sites checked, 37 defects found, 5 false leads cleared. Playwright and Python since 2017.
+
+Test result: 4 of 4 tests passing.
