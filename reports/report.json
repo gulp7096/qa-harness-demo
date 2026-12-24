@@ -1,0 +1,10 @@
+{
+  "total": 2,
+  "flaky": [],
+  "stable_pass": [
+    "login",
+    "inventory"
+  ],
+  "stable_fail": [],
+  "verdict": "PASS"
+}
